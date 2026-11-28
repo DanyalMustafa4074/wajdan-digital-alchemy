@@ -106,7 +106,7 @@ export const WajdanHero = () => {
                   playsInline
                   preload="metadata"
                   poster="/vsl-thumbnail.webp"
-                  src="https://assets.cdn.filesafe.space/tO3gTsDSPj1E3pHcRoWR/media/6ace4351ed5644a05ff55c45.mp4"
+                  src="https://assets.cdn.filesafe.space/tO3gTsDSPj1E3pHcRoWR/media/6ad2691586f4a10b2fa6b9a6.mp4"
                   aria-label="Wajdan VSL"
                   onTimeUpdate={handleTimeUpdate}
                   onPlay={() => {
